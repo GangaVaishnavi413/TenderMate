@@ -1,0 +1,6 @@
+streamlit==1.68.0
+PyMuPDF==1.28.2
+sentence-transformers==6.3.0
+chromadb==0.4.16
+google-genai==3.11.1
+python-dotenv==1.2.4
